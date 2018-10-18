@@ -49,4 +49,8 @@ In the initial section of the code are all the variables that you need to update
 
 ## Output files
 ### CSV Output
-### Map Images
+**Reference** ,  **Site** **Name** ,  Address ,  City ,  Postcode ,  **Users** , Company ,  Longitude  ,  Latitude  , Icon  ,  Icon_Coord_x  , Icon_Coord_y  
+The final 3 fields cover items required as part of the running of the code. Icon stores the Icon assigned to the site and the Circle Colour. Icon_Coord_x and _y are the locations on the map of where the pushpins are located and the centre of the circle.
+You should use the CSV Output file to identify issues with the map before re-running.
+
+
