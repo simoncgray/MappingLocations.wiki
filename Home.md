@@ -44,8 +44,8 @@ In the initial section of the code are all the variables that you need to update
 * Icon_DF = pd.DataFrame(data={'Company':["CompanyA", "CompanyB", "CompanyC"], 'Large':[67,67,67], 'Medium':[67,67,67], 'Small':[67,67,67], 'Colour':['b','r','w']}) - *REQUIRED* A DataFrame that allows you to change the Pushpin Icons. These won't be seen in the augmented map, but will be seen in the Bing Map produced maps. You need to update the Companies with the Company names in the input CSV, these need to be syntaxically the same. You can have more or less than 3 Companies, just amend accordingly. Colour is used for the augmented circles. Icon Codes - 67 is smallest. Colours - (g)reen; (r)ed; (b)lue; (w)hite; (y)ellow
 
 ### CSV file
-*Reference*   *Site Name*   Address   City   Postcode   *Users*  Company   Longitude    Latitude  
-*NOTE* Either Address and City or Postcode are *REQUIRED*
+**Reference**   **Site** **Name**   Address   City   Postcode   **Users**  Company   Longitude    Latitude  
+**NOTE** Either Address and City or Postcode are **REQUIRED**
 
 ## Output files
 ### CSV Output
